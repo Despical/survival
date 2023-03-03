@@ -1,0 +1,12 @@
+Scoreboard:
+  Title: "&eSurvival"
+  Content:
+    - ""
+    - "Lokasyonun:"
+    - "  X: %x%, Y: %y%, Z: %z%"
+    - "%check%"
+    - "%check%Diğer:"
+    - "  %player_1%: &a%player_1_direction% &f(&a%player_1_distance%m&f, &a%player_1_health%&c❤&f)"
+    - "%check%"
+    - "%check%Diğer:"
+    - "  %player_2%: &a%player_2_direction% &f(&a%player_2_distance%m&f, &a%player_2_health%&c❤&f)"
